@@ -8,9 +8,9 @@
 
 This program writes a single funny line about what's inside your fridge, formatted as if it were a dating profile written by the appliance itself. The output goes to `/output/entry.txt` (or `$OUTPUT_DIR/entry.txt`).
 
-The joke: **"I have three cheeses: one I love, one saved for guests who never come, and one that's been growing fur since last summer."**
+The joke: **"My owner is a loyal homebody who saves one of their three cheeses for guests who never come and calls the furry one 'aged.'"**
 
-It captures the universal experience of having an over-stocked fridge with items you're emotionally attached to but rarely use, plus at least one item that's been forgotten long enough to develop mold.
+This captures the fridge's perspective as it observes its owner through dating-profile language. The escalation (love → save for imaginary guests → growing fur) creates narrative arc while "loyal homebody" signals earnest self-description typical of dating bios. The punchline lands in the back half with the ironic detail about calling mold "aged."
 
 ## How to Run
 

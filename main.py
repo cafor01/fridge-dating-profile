@@ -4,7 +4,7 @@
 import os
 from pathlib import Path
 
-LINE = "I have three cheeses: one I love, one saved for guests who never come, and one that's growing fur."
+LINE = "I have three cheeses: one I love, one saved for guests who never come, and one that's been growing fur since last summer."
 
 
 def main():
